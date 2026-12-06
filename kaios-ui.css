@@ -839,34 +839,27 @@ body {
   gap: 5px;
 }
 
-.kai-accent-swatch[data-swatch="red"] { background-color: #c62828; }
-.kai-accent-swatch[data-swatch="orange"] { background-color: #e65100; }
-.kai-accent-swatch[data-swatch="yellow"] { background-color: #d97706; }
-.kai-accent-swatch[data-swatch="green"] { background-color: #0b8043; }
-.kai-accent-swatch[data-swatch="aqua"] { background-color: #00796b; }
-.kai-accent-swatch[data-swatch="blue"] { background-color: #0066cc; }
-.kai-accent-swatch[data-swatch="purple"] { background-color: #6219d6; }
-.kai-accent-swatch[data-swatch="pink"] { background-color: #ad1457; }
-.kai-accent-swatch[data-swatch="monochrome"] { background-color: #323232; }
+.kai-accent-swatch[data-swatch="red"] { background-color: #b71c1c; }
+.kai-accent-swatch[data-swatch="orange"] { background-color: #bf360c; }
+.kai-accent-swatch[data-swatch="yellow"] { background-color: #b45309; }
+.kai-accent-swatch[data-swatch="green"] { background-color: #096b38; }
+.kai-accent-swatch[data-swatch="aqua"] { background-color: #00695c; }
+.kai-accent-swatch[data-swatch="blue"] { background-color: #0055aa; }
+.kai-accent-swatch[data-swatch="purple"] { background-color: #5814c4; }
+.kai-accent-swatch[data-swatch="pink"] { background-color: #96104a; }
+.kai-accent-swatch[data-swatch="monochrome"] { background-color: #222222; }
 
-[data-theme="dark"] .kai-accent-swatch[data-swatch="red"] { background-color: #c62828; }
-[data-theme="dark"] .kai-accent-swatch[data-swatch="orange"] { background-color: #d84315; }
-[data-theme="dark"] .kai-accent-swatch[data-swatch="yellow"] { background-color: #b45309; }
-[data-theme="dark"] .kai-accent-swatch[data-swatch="green"] { background-color: #15803d; }
-[data-theme="dark"] .kai-accent-swatch[data-swatch="aqua"] { background-color: #00796b; }
-[data-theme="dark"] .kai-accent-swatch[data-swatch="blue"] { background-color: #005bb5; }
-[data-theme="dark"] .kai-accent-swatch[data-swatch="purple"] { background-color: #6d28d9; }
-[data-theme="dark"] .kai-accent-swatch[data-swatch="pink"] { background-color: #ad1457; }
+[data-theme="dark"] .kai-accent-swatch[data-swatch="red"] { background-color: #ff8a80; }
+[data-theme="dark"] .kai-accent-swatch[data-swatch="orange"] { background-color: #ffb74d; }
+[data-theme="dark"] .kai-accent-swatch[data-swatch="yellow"] { background-color: #fbbf24; }
+[data-theme="dark"] .kai-accent-swatch[data-swatch="green"] { background-color: #4ade80; }
+[data-theme="dark"] .kai-accent-swatch[data-swatch="aqua"] { background-color: #4dd0e1; }
+[data-theme="dark"] .kai-accent-swatch[data-swatch="blue"] { background-color: #60a5fa; }
+[data-theme="dark"] .kai-accent-swatch[data-swatch="purple"] { background-color: #b794f6; }
+[data-theme="dark"] .kai-accent-swatch[data-swatch="pink"] { background-color: #f48fb1; }
 [data-theme="dark"] .kai-accent-swatch[data-swatch="monochrome"] { background-color: #f2f2f4; }
 
-[data-theme="paper"] .kai-accent-swatch[data-swatch="red"] { background-color: #c62828; }
-[data-theme="paper"] .kai-accent-swatch[data-swatch="orange"] { background-color: #e65100; }
-[data-theme="paper"] .kai-accent-swatch[data-swatch="yellow"] { background-color: #d97706; }
-[data-theme="paper"] .kai-accent-swatch[data-swatch="green"] { background-color: #0b8043; }
-[data-theme="paper"] .kai-accent-swatch[data-swatch="aqua"] { background-color: #00796b; }
-[data-theme="paper"] .kai-accent-swatch[data-swatch="blue"] { background-color: #0066cc; }
-[data-theme="paper"] .kai-accent-swatch[data-swatch="purple"] { background-color: #6219d6; }
-[data-theme="paper"] .kai-accent-swatch[data-swatch="pink"] { background-color: #ad1457; }
+[data-theme="paper"] .kai-accent-swatch[data-swatch="purple"] { background-color: #5412bd; }
 [data-theme="paper"] .kai-accent-swatch[data-swatch="monochrome"] { background-color: #2c241b; }
 
 .kai-list-row.is-focused .kai-accent-swatch {
