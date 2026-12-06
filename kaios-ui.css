@@ -90,8 +90,9 @@ body[data-theme="dark"][data-accent="red"] {
 :root[data-accent="orange"],
 body[data-accent="orange"] {
   --kai-accent: #e65100;
-  --kai-accent-strong: #d84315;
+  --kai-accent-strong: #bf360c;
   --kai-accent-tint: rgba(230, 81, 0, 0.10);
+  --kai-focus-bg: #bf360c;
   --kai-highlight-bg: rgba(230, 81, 0, 0.14);
   --kai-text-inverted: #ffffff;
 }
@@ -101,6 +102,7 @@ body[data-theme="dark"][data-accent="orange"] {
   --kai-accent: #d84315;
   --kai-accent-strong: #ffb74d;
   --kai-accent-tint: rgba(255, 152, 0, 0.18);
+  --kai-focus-bg: #bf360c;
   --kai-highlight-bg: rgba(255, 152, 0, 0.26);
   --kai-text-inverted: #ffffff;
 }
@@ -110,6 +112,7 @@ body[data-accent="yellow"] {
   --kai-accent: #d97706;
   --kai-accent-strong: #b45309;
   --kai-accent-tint: rgba(217, 119, 6, 0.13);
+  --kai-focus-bg: #b45309;
   --kai-highlight-bg: rgba(245, 158, 11, 0.18);
   --kai-text-inverted: #ffffff;
 }
@@ -119,6 +122,7 @@ body[data-theme="dark"][data-accent="yellow"] {
   --kai-accent: #b45309;
   --kai-accent-strong: #fbbf24;
   --kai-accent-tint: rgba(251, 191, 36, 0.18);
+  --kai-focus-bg: #b45309;
   --kai-highlight-bg: rgba(251, 191, 36, 0.24);
   --kai-text-inverted: #ffffff;
 }
