@@ -1,8 +1,8 @@
 # pdyq-kaios-ui
 
-A small, CSS-only KaiOS interface kit shared by KaiMushaf and KaiSalah.
-
-Version: **1.1.0**
+A small, CSS-only KaiOS interface kit shared by
+[KaiMushaf](https://github.com/pdyq/KaiMushaf) and
+[KaiSalah](https://github.com/pdyq/KaiSalah).
 
 Repository: https://github.com/pdyq/pdyq-kaios-ui
 
