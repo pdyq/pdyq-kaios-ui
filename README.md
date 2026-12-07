@@ -1,8 +1,9 @@
 # pdyq-kaios-ui
 
 A small, CSS-only KaiOS interface kit shared by
-[KaiMushaf](https://github.com/pdyq/KaiMushaf) and
-[KaiSalah](https://github.com/pdyq/KaiSalah).
+[Qaaf](https://github.com/pdyq/Qaaf),
+[Saad](https://github.com/pdyq/Saad), and
+[Ayn](https://github.com/pdyq/Ayn).
 
 Repository: https://github.com/pdyq/pdyq-kaios-ui
 
@@ -192,12 +193,12 @@ A bottom-sheet confirmation surface. The app keeps the softkey bar visible below
 <div class="kai-empty-message">No results</div>
 ```
 
-## KaiSalah migration notes
+## Saad migration notes
 
-KaiSalah is not migrated yet. When it is, the mapping is:
+Saad is not migrated yet. When it is, the mapping is:
 
 - Existing `--kai-bg`, `--kai-accent`, `--kai-surface`, `--kai-text` already match kit tokens.
 - Replace local header/softkey chrome with `.kai-header` / `.kai-softkey-bar`.
 - Map `.setting-group` and `#prayer-list li` to `.kai-list-row`; use `.is-compact` for the 34px prayer rows and app-specific flex modifiers where the list fills the screen.
-- Keep KaiSalah's prayer calculations, alarm logic, and key handling. The kit does not own behavior.
+- Keep Saad's prayer calculations, alarm logic, and key handling. The kit does not own behavior.
 - Remove the unused copied `kaios-native-ui.*` files if the kit replaces them.
